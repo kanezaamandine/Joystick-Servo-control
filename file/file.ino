@@ -17,15 +17,15 @@ void setup() {
 }
 
 void loop() {
-  int x_val = analogRead(x_pin);
-  int y_val= analogRead(y_pin);
+  int x_v = analogRead(x_pin);
+  int y_v= analogRead(y_pin);
   iny angle= map(x_val,0,1023,0,180);
   myServo.write(angle);
   delay(15);
   Serial.print("(");
-  Serial.print(x_val);
+  Serial.print(x_v);
   Serial.print(",");
-  Serial.print(y_val);
+  Serial.print(y_v);
   Serial.println(")");
   delay(250);
 
